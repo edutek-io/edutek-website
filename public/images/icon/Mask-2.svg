@@ -1,0 +1,9 @@
+<svg width="50" height="55" viewBox="0 0 50 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M42.5 5H37.5V2.5C37.5 1 36.5 0 35 0C33.5 0 32.5 1 32.5 2.5V5H17.5V2.5C17.5 1 16.5 0 15 0C13.5 0 12.5 1 12.5 2.5V5H7.5C3.25 5 0 8.25 0 12.5V47.5C0 51.75 3.25 55 7.5 55H42.5C46.75 55 50 51.75 50 47.5V12.5C50 8.25 46.75 5 42.5 5ZM7.5 10H12.5V12.5C12.5 14 13.5 15 15 15C16.5 15 17.5 14 17.5 12.5V10H32.5V12.5C32.5 14 33.5 15 35 15C36.5 15 37.5 14 37.5 12.5V10H42.5C44 10 45 11 45 12.5V20H5V12.5C5 11 6 10 7.5 10ZM7.5 50H42.5C44 50 45 49 45 47.5V25H5V47.5C5 49 6 50 7.5 50Z" fill="url(#paint0_linear_211_381)"/>
+<defs>
+<linearGradient id="paint0_linear_211_381" x1="25" y1="0" x2="25" y2="55" gradientUnits="userSpaceOnUse">
+<stop stop-color="#009ADA"/>
+<stop offset="1" stop-color="#223A79"/>
+</linearGradient>
+</defs>
+</svg>

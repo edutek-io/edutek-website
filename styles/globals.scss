@@ -1,0 +1,313 @@
+@import "./tailwind.css";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+@import "./tinymce.scss";
+@import "./phone.scss";
+
+:root {
+  --color-primary: #009ADA;
+  --color-primary-20: #009ada33;
+  --color-secondary: #223A79;
+  --color-blue-1: #1CBBF2;
+  --color-blue-2: #f5f7fe;
+  --color-gray-1: #505050;
+  --color-gray-2: #E5E5E5;
+  --color-gray-3: #D9D9D9;
+  --color-gray-4: #EBE9F1;
+  --color-red-500: #ef4444;
+  --color-black50: #01010180;
+  --color-success: #28c76f;
+  --color-danger: rgb(239, 68, 68);
+  --color-gold: #987c4d;
+  --color-white-1: #fdfdfd;
+  --color-deactive: rgba(80, 80, 80, .5)
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: 'Roboto', sans-serif !important;
+  scroll-behavior: smooth;
+  background: #fff;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.text-40 {
+  font-size: 40px;
+}
+
+.card-shadow {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+  transition: all ease-in-out 200ms;
+
+  &:hover {
+    box-shadow: rgb(0,154,218, .7) 0px 4px 12px;
+  }
+}
+
+.card-shadow-without-effect {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 4px 12px;
+}
+
+.header-shadow {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 8px 29px;
+}
+
+.text-gradient {
+  background: linear-gradient(to bottom, #B0E8FF 32%, var(--color-primary) 100%);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+.background-gradient {
+  background: linear-gradient(to bottom, #B0E8FF 0%, var(--color-primary) 100%);
+}
+
+.background-primary {
+  background: var(--color-primary);
+}
+
+.background-secondary {
+  background: var(--color-secondary);
+}
+
+.mapContainer {
+  width: 100%;
+  height: 600px;
+}
+
+.background-mobile-menu {
+  background-color: rgba($color: #000000, $alpha: 0.5);
+}
+
+.facebook {
+  color: #3B5998;
+  border: 1px solid #3B5998;
+}
+.facebook:hover {
+  color: #fff;
+  background: #3B5998;
+}
+
+.youtube {
+  color: #FF0100;
+  border: 1px solid #FF0100;
+}
+.youtube:hover {
+  color: #fff;
+  background: #FF0100;
+}
+
+.gitbook {
+  color: #346ddb;
+  border: 1px solid #346ddb;
+}
+
+.gitbook:hover {
+  background: #346ddb;
+}
+
+.gitbook-icon path {
+   fill: #346ddb;
+}
+
+.gitbook:hover .gitbook-icon path {
+  fill: #fff;
+}
+
+@keyframes animateWave {
+  0% {
+    background-color: rgba(255,255,255,0.4);
+    opacity: 1;
+    transform: scale(1.0);
+  }
+  100% {
+    background-color: rgba(255,255,255,0.4);
+    opacity: 0;
+    transform: scale(5.0);
+  }
+}
+
+.wave-1 {
+  border-radius: 50%;
+  position: absolute;
+  left: 60px;
+  top: 60px;
+  background-color: rgba(255,255,255,0.4);
+  width: 40px;
+  height: 40px;
+  transition: ease-in;
+  animation-delay: 1s;
+  animation-duration: 5s;
+  animation-name: animateWave;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+
+.wave-2 {
+  border-radius: 50%;
+  position: absolute;
+  left: 60px;
+  top: 60px;
+  background-color: rgba(255,255,255,0.4);
+  width: 40px;
+  height: 40px;
+  transition: ease-in;
+  animation-delay: 2.5s;
+  animation-duration: 5s;
+  animation-name: animateWave;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+
+.wave-3 {
+  border-radius: 50%;
+  position: absolute;
+  left: 60px;
+  top: 60px;
+  background-color: rgba(255,255,255,0.4);
+  width: 40px;
+  height: 40px;
+  transition: ease-in;
+  animation-delay: 4s;
+  animation-duration: 5s;
+  animation-name: animateWave;
+  animation-iteration-count: infinite;
+  animation-direction: normal;
+}
+
+.drop-shadow-icon {
+  filter: drop-shadow(0px 5px 2px rgba(80, 80, 80, .3));
+}
+
+input:-webkit-autofill {transition: background-color 5000s ease-in-out 0s;}
+
+.icon-check-animation {
+  polyline {
+    animation: showCheckedIconpolyline 0.5s forwards;
+    animation-delay: 0.5s;
+    stroke-dasharray: 52;
+    stroke-dashoffset: 52;
+    @keyframes showCheckedIconpolyline {
+      from {
+        stroke-dasharray: 52;
+        stroke-dashoffset: 52;
+      }
+      to {
+        stroke-dasharray: 52;
+        stroke-dashoffset: 104;
+      }
+    }
+  }
+  path {
+    animation: showCheckedIconPath 0.5s forwards;
+    stroke-dasharray: 35;
+    stroke-dashoffset: 118;
+    @keyframes showCheckedIconPath {
+      from {
+        stroke-dasharray: 35;
+        stroke-dashoffset: 118;
+      }
+      to {
+        stroke-dasharray: 58;
+        stroke-dashoffset: 118;
+      }
+    }
+  }
+}
+
+.setting-loading {
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  & > div {
+      position: relative;
+      height: 200px;
+      width: 230px;
+      & > *:nth-child(1) {
+          animation: myRotateLeft infinite 5s linear;
+          position: absolute;
+          top: 0;
+          left: 170px;
+      }
+      & > *:nth-child(2) {
+          animation: myRotateLeft infinite 5s linear;
+          position: absolute;
+          top: 0;
+          left: 0;
+      }
+      & > *:nth-child(3) {
+          animation: myRotateLeft infinite 5s linear;
+          position: absolute;
+          top: 130px;
+          left: 20px;
+      }
+      & > *:nth-child(4) {
+          animation: myRotateRight infinite 5s linear;
+          position: absolute;
+          top: 50px;
+          left: 90px;
+      }
+  }
+  @keyframes myRotateRight {
+      from {
+          transform: rotate(0);
+      }
+      to {
+          transform: rotate(360deg);
+      }
+  }
+  @keyframes myRotateLeft {
+      from {
+          transform: rotate(0);
+      }
+      to {
+          transform: rotate(-360deg);
+      }
+  }
+}
+
+.blog-title {
+  -webkit-line-clamp: 2;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+}
+
+.blog-short-description {
+  -webkit-line-clamp: 1;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+}
+
+.blog-description {
+  -webkit-line-clamp: 3;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+}
+
+.container-shadow {
+  box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+}
+
+.dropdown-shadow {
+  box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+}
+
+.icon-answer-container {
+  transition: transform 300ms ease;
+}
+
+.icon-answer-container.collapse-answer {
+  transform: rotate(-180deg);
+}
+

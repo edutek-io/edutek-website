@@ -1,0 +1,372 @@
+.unreset {
+  /**
+ * Unreset CSS
+ *
+ * Copyright (C) 2016 Kite
+ * License MIT
+ * Version 1.0.0
+ *
+ * Unreset CSS restores browsers' default element styles which are reset by
+ * Eric Meyer's Reset CSS, YUI 3 Reset CSS, HTML5 Reset Stylesheet of HTML5
+ * Doctor, or Tim Murtaugh's HTML5 Reset.
+ */
+
+  html {
+    box-sizing: content-box;
+  }
+
+  body {
+    margin: 8px;
+    line-height: normal;
+  }
+
+  a {
+    color: -webkit-link;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-line: underline;
+    text-decoration-thickness: initial;
+    text-decoration-style: initial;
+    text-decoration-color: initial;
+  }
+
+  p {
+    margin: 1em 0;
+  }
+
+  blockquote,
+  figure {
+    display:table;
+    margin:1rem auto;
+  }
+
+  q {
+    quotes: "“" "”" "‘" "’";
+
+    &:before {
+      content: open-quote;
+    }
+
+    &:after {
+      content: close-quote;
+    }
+  }
+
+  hr {
+    border-color:#ccc;
+    border-style:solid;
+    border-width:1px 0 0 0
+  }
+
+  h1 {
+    font-size: 2em;
+    font-weight: bold;
+    margin: 0.67em 0;
+  }
+
+  h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin: 0.83em 0;
+  }
+
+  h3 {
+    font-size: 1.17em;
+    font-weight: bold;
+    margin: 1em 0;
+  }
+
+  h4 {
+    font-size: 1.00em;
+    font-weight: bold;
+    margin: 1.33em 0;
+  }
+
+  h5 {
+    font-size: 0.83em;
+    font-weight: bold;
+    margin: 1.67em 0;
+  }
+
+  h6 {
+    font-size: 0.67em;
+    font-weight: bold;
+    margin: 2.33em 0;
+  }
+
+  article, aside, nav, section {
+
+    h1 {
+      font-size: 1.5em;
+      font-weight: bold;
+      margin: 0.83em 0;
+    }
+
+    article, aside, nav, section {
+
+      h1 {
+        font-size: 1.17em;
+        font-weight: bold;
+        margin: 1em 0;
+      }
+
+      article, aside, nav, section {
+
+        h1 {
+          font-size: 1.00em;
+          font-weight: bold;
+          margin: 1.33em 0;
+        }
+
+        article, aside, nav, section {
+
+          h1 {
+            font-size: 0.83em;
+            font-weight: bold;
+            margin: 1.67em 0;
+          }
+
+          article, aside, nav, section {
+
+            h1 {
+              font-size: 0.67em;
+              font-weight: bold;
+              margin: 2.33em 0;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  table {
+    border-collapse:collapse;
+    border-spacing: 2px;
+    border-color: gray;
+  }
+
+  thead,
+  tbody,
+  tfoot,
+  tr {
+    border-color: inherit;
+    vertical-align: middle;
+  }
+
+  td, th {
+    padding: 1px;
+    vertical-align: inherit;
+  }
+
+  th {
+    font-weight: bold
+  }
+
+  caption {
+    text-align: center;
+  }
+
+  ul, menu {
+    list-style-type: disc;
+    margin: 1em 0;
+    padding: 0 0 0 40px;
+  }
+
+  ol {
+    list-style-type: decimal;
+    margin: 1em 0;
+    padding: 0 0 0 40px;
+  }
+
+  ul, ol {
+
+    ul {
+      list-style-type: circle;
+    }
+
+    ul, ol {
+
+      ul {
+        list-style-type: square;
+      }
+    }
+  }
+
+  dd {
+    margin: 0 0 0 40px;
+  }
+
+  dl {
+    margin: 1em 0;
+  }
+
+  ul, ol, menu, dl {
+
+    ul, ol, menu, dl {
+      margin: 0;
+    }
+  }
+
+  legend {
+    padding: 0 2px;
+  }
+
+  fieldset {
+    border-style: groove;
+    border-width: 2px;
+    border: 2px groove ThreeDFace;
+    margin: 0 2px;
+    padding: 0 2px 3px;
+    -webkit-padding-before: 0.35em;
+    -webkit-padding-start: 0.75em;
+    -webkit-padding-end: 0.75em;
+    -webkit-padding-after: 0.625em;
+  }
+
+  ins {
+    background-color: transparent;
+    font-weight: inherit;
+    text-decoration: underline;
+  }
+
+  b, strong {
+    font-weight: bold;
+  }
+
+  i, cite, em, var, address, dfn {
+    font-style: italic;
+    font-weight: inherit;
+  }
+
+  abbr[title], dfn[title] {
+    border-bottom: 0;
+    cursor: default;
+    font-weight: inherit;
+  }
+
+  tt, code, kbd, samp {
+    font-family: monospace;
+    font-weight: inherit;
+  }
+
+  code {
+    background-color:#e8e8e8;
+    border-radius:3px;
+    padding:.1rem .2rem
+  }
+
+  pre {
+    font-family: monospace;
+    margin: 1em 0;
+    white-space: pre;
+  }
+
+  mark {
+    background-color: yellow;
+    color: black;
+    font-style: normal;
+    font-weight: inherit;
+  }
+
+  big {
+    font-size: larger;
+    font-weight: inherit;
+  }
+
+  small {
+    font-size: smaller;
+    font-weight: inherit;
+  }
+
+  sub, sup {
+    font-weight: inherit;
+    line-height: inherit;
+    position: static;
+  }
+
+  sub {
+    font-size: smaller;
+    bottom: 0;
+    vertical-align: sub;
+  }
+
+  sup {
+    font-size: smaller;
+    top: 0;
+    vertical-align: super;
+  }
+
+  ruby {
+
+    > rt {
+      font-size: 50%;
+    }
+  }
+
+  iframe {
+    border: 2px inset;
+  }
+
+  body {
+    font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,'Open Sans','Helvetica Neue',sans-serif;
+    line-height:1.4;
+    margin:1rem
+  }
+
+  table {
+    border-collapse:collapse
+  }
+
+  table:not([cellpadding]) td,table:not([cellpadding]) th{
+    padding:.4rem
+  }
+
+  table[border]:not([border="0"]):not([style*=border-width]) td,table[border]:not([border="0"]):not([style*=border-width]) th{
+    border-width:1px
+  }
+
+  table[border]:not([border="0"]):not([style*=border-style]) td,table[border]:not([border="0"]):not([style*=border-style]) th{
+    border-style:solid
+  }
+
+  table[border]:not([border="0"]):not([style*=border-color]) td,table[border]:not([border="0"]):not([style*=border-color]) th{
+    border-color:#ccc
+  }
+
+  figure{
+    display:table;
+    margin:1rem auto
+  }
+
+  figure figcaption{
+    color:#999;
+    display:block;
+    margin-top:.25rem;
+    text-align:center
+  }
+
+  hr{
+    border-color:#ccc;
+    border-style:solid;
+    border-width:1px 0 0 0
+  }
+
+  code{
+    background-color:#e8e8e8;
+    border-radius:3px;
+    padding:.1rem .2rem
+  }
+
+  .mce-content-body:not([dir=rtl]) blockquote{
+    border-left:2px solid #ccc;
+    margin-left:1.5rem;
+    padding-left:1rem
+  }
+
+  .mce-content-body[dir=rtl] blockquote{
+    border-right:2px solid #ccc;
+    margin-right:1.5rem;
+    padding-right:1rem
+  }
+
+}
